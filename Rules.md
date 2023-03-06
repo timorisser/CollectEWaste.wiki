@@ -1,10 +1,10 @@
-# Regeln
+# Regeln für die Projektarbeit
 
 ## Projektmanagement
 
 Arbeitsschritte werden als Userstory beansprucht und im Kanban Board vermerkt.
 
-Wöchentlich ein StandUp mit Informationen über den aktuellen Arbeitsstand. Bei Probleme
+Wöchentlich ein StandUp, mit Informationen über den aktuellen Arbeitsstand. Bei Problemen sofortige Kommunikation, und nicht erst beim nächsten StandUp!
 
 ## GitHub
 
@@ -12,7 +12,8 @@ Nach Fertigstellung eines Problems sofortiges commiten & pushen auf GitHub. Comm
 
 ## andere Dateien
 
-Alle relevanten Dateien zu diesem Projekt werden in folgenden SharePoint Ordner gespeichert.
-Für die Benennung der Dokumente gibt es keine Richtlinie, allerdings sollten diese Aussagekräftig sein.
+Alle relevanten Dateien zu diesem Projekt, werden in folgenden SharePoint Ordner gespeichert!
 
-[SharePoint](https://tgmwien-my.sharepoint.com/:f:/r/personal/trisser_student_tgm_ac_at/Documents/ITP/Recycling%20Heroes?csf=1&web=1&e=NsqAwA)
+[Link zum SharePoint](https://tgmwien-my.sharepoint.com/:f:/r/personal/trisser_student_tgm_ac_at/Documents/ITP/Recycling%20Heroes?csf=1&web=1&e=NsqAwA)
+
+Für die Benennung der Dokumente gibt es keine Richtlinie, allerdings sollten diese Aussagekräftig sein.
