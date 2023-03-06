@@ -8,7 +8,7 @@ Wöchentlich ein StandUp, mit Informationen über den aktuellen Arbeitsstand. Be
 
 ## GitHub
 
-Nach Fertigstellung eines Problems sofortiges commiten & pushen auf GitHub. Commit Message beinhaltet den Namen der Userstory und ausreichend Informationen zu der geleisteten Arbeit.
+Nach Fertigstellung einer Userstory, sofortiges commiten & pushen auf GitHub. Commit Message beinhaltet den Namen der Userstory und ausreichend Informationen zu der geleisteten Arbeit.
 
 ## andere Dateien
 
