@@ -4,6 +4,9 @@
 
 - [ ] [US0001 Projektantrag](https://github.com/timorisser/CollectEWaste/wiki/US0001-Projektantrag)
 - [ ] [US0002 Lastenheft](https://github.com/timorisser/CollectEWaste/wiki/Lastenheft)
+- [ ] [US0003 Zeitaufzeichnung](https://github.com/timorisser/CollectEWaste/wiki/Zeitaufzeichnung)
+- [ ] [US0004 Machbarkeitsstudie](https://github.com/timorisser/CollectEWaste/wiki/Machbarkeitsstudie)
+- [ ] [US0005 Projektpräsentationen](https://github.com/timorisser/CollectEWaste/wiki/Projektpr%C3%A4sentationen)
 
 ## Web
 
