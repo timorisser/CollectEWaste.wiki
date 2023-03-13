@@ -18,7 +18,7 @@
 
 ## Backend
 
-- [ ] US3001 Name
+- [ ] [US3001 Stückzahlen](https://github.com/timorisser/CollectEWaste/wiki/US3001-St%C3%BCckzahlen)
 
 ## Design
 
