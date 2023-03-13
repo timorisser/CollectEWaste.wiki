@@ -25,4 +25,4 @@
 
 ## Design
 
-- [ ] US4001 Name
+- [ ] [US4001 Redesign](https://github.com/timorisser/CollectEWaste/wiki/US4001-Redesign)
