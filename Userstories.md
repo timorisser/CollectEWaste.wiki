@@ -14,7 +14,7 @@
 
 ## App
 
-- [ ] US2001 Name
+- [ ] [US2002 Chat-Funktion](https://github.com/timorisser/CollectEWaste/wiki/US2002-Chatfunktion)
 
 ## Backend
 
