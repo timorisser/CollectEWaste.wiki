@@ -2,7 +2,7 @@
 
 ## Beschreibung
 
-Implementierung einer Der Stückzahlen der Geräte
+Implementierung der Stückzahlen der Geräte
 
 ## Akzeptanzkriterien
 
