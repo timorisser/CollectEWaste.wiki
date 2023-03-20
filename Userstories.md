@@ -16,7 +16,7 @@
 
 - [ ] [US2002 Chat-Funktion](https://github.com/timorisser/CollectEWaste/wiki/US2002-Chatfunktion)
 
-- [ ] [US2003 Chat-Funktion](https://github.com/timorisser/CollectEWaste/wiki/US2003-St%C3%BCckanzahl-implementieren)
+- [ ] [US2003 Stückanzahlen](https://github.com/timorisser/CollectEWaste/wiki/US2003-St%C3%BCckanzahl-implementieren)
 ## Backend
 
 - [ ] [US3001 Stückzahlen](https://github.com/timorisser/CollectEWaste/wiki/US3001-St%C3%BCckzahlen)
