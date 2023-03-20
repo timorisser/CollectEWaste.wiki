@@ -11,6 +11,8 @@
 ## Web
 
 - [ ] US1001 Name
+- [ ] [US1002 Chat-Funktion](https://github.com/timorisser/CollectEWaste/wiki/US1002-Chatfunktion)
+- [ ] [US1003 Stückanzahlen](https://github.com/timorisser/CollectEWaste/wiki/US1003-St%C3%BCckanzahl)
 
 ## App
 
