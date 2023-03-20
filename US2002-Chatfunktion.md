@@ -10,7 +10,7 @@ Der Chat funktioniert Geräte übergreifend und live
 
 ## Dauer
 
-69 Stunden
+6-9 Stunden
 
 ## Sonstiges
 
