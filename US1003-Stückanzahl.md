@@ -1,8 +1,8 @@
-# US1003 Stückanzahl implementieren 
+# US1003 Stückanzahl 
 
 ## Beschreibung
 
-Implementierung einer Chatfunktion
+Implementierung der Stückanzahlen der Geräte 
 
 ## Akzeptanzkriterien
 
