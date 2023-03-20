@@ -2,7 +2,7 @@
 
 ## Beschreibung
 
-Implementierung einer Chatfunktion
+Implementierung einer Der Stückzahlen der Geräte
 
 ## Akzeptanzkriterien
 
